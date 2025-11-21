@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rueda de Emociones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Fredoka', 'sans-serif'],
+              body: ['Quicksand', 'sans-serif'],
+            },
+            colors: {
+              'pastel-red': '#FFB7B2',
+              'pastel-red-dark': '#FF9E99',
+              'pastel-orange': '#FFDAC1',
+              'pastel-orange-dark': '#FFC8A2',
+              'pastel-yellow': '#FFF7B2', // More vivid for text contrast
+              'pastel-yellow-dark': '#FFF285',
+              'pastel-green': '#E2F0CB',
+              'pastel-green-dark': '#C7E5A0',
+              'pastel-blue': '#B5EAD7', // Minty blue
+              'pastel-blue-dark': '#90DAB9',
+              'pastel-purple': '#E0BBE4',
+              'pastel-purple-dark': '#CC99D6',
+              'pastel-gray': '#D3D3D3',
+              'pastel-gray-dark': '#B0B0B0',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #fdfbf7;
+        background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
